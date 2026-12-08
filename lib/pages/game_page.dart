@@ -1,5 +1,11 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../models/game_model.dart';
+
+import '../widgets/number_box.dart';
+import '../widgets/score_panel.dart';
+import '../widgets/game_result.dart';
+
 class GamePage extends StatelessWidget {
   const GamePage({super.key});
 
@@ -32,8 +38,9 @@ class GamePage extends StatelessWidget {
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceEvenly,
               children: [
-                numberBox("76", "Number 1"),
-                numberBox("6", "Number 2"),
+                NumberBox(label: "Number 1", number: 76, onTap: () {}),
+
+                NumberBox(label: "Number 2", number: 6, onTap: () {}),
               ],
             ),
 
@@ -52,33 +59,12 @@ class GamePage extends StatelessWidget {
             const SizedBox(height: 20),
 
             // Score panel
-            Container(
-              width: double.infinity,
-              padding: const EdgeInsets.all(20),
-              decoration: BoxDecoration(
-                color: Colors.white,
-                borderRadius: BorderRadius.circular(15),
-              ),
-              child: const Column(
-                children: [
-                  Text("Correct : 0", style: TextStyle(fontSize: 20)),
-                  SizedBox(height: 15),
-                  Text("Incorrect : 0", style: TextStyle(fontSize: 20)),
-                ],
-              ),
-            ),
+            const ScorePanel(correct: 0, incorrect: 0),
 
             const SizedBox(height: 40),
 
             // Game result
-            const Text(
-              "Ready to Play!",
-              style: TextStyle(
-                fontSize: 25,
-                fontWeight: FontWeight.bold,
-                color: Color(0xFF3949AB),
-              ),
-            ),
+            const GameResult(message: "Ready to Play!"),
 
             const Spacer(),
 
@@ -105,40 +91,6 @@ class GamePage extends StatelessWidget {
             const SizedBox(height: 20),
           ],
         ),
-      ),
-    );
-  }
-
-  // Reusable number box
-  Widget numberBox(String number, String label) {
-    return Container(
-      width: 140,
-      height: 160,
-      decoration: BoxDecoration(
-        color: Colors.white,
-        borderRadius: BorderRadius.circular(18),
-        boxShadow: [
-          BoxShadow(
-            color: Colors.black.withOpacity(0.10),
-            blurRadius: 10,
-            offset: const Offset(0, 4),
-          ),
-        ],
-      ),
-      child: Column(
-        mainAxisAlignment: MainAxisAlignment.center,
-        children: [
-          Text(label, style: const TextStyle(fontSize: 16, color: Colors.grey)),
-          const SizedBox(height: 15),
-          Text(
-            number,
-            style: const TextStyle(
-              fontSize: 42,
-              fontWeight: FontWeight.bold,
-              color: Color(0xFF3949AB),
-            ),
-          ),
-        ],
       ),
     );
   }
