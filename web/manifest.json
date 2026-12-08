@@ -1,6 +1,6 @@
 {
-    "name": "first_flutter_37b",
-    "short_name": "first_flutter_37b",
+    "name": "number_generator",
+    "short_name": "number_generator",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

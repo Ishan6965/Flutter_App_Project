@@ -1,4 +1,4 @@
-package com.first_flutter_37b.first_flutter_37b
+package com.example.number_generator
 
 import io.flutter.embedding.android.FlutterActivity
 
