@@ -33,7 +33,6 @@ class GameModel {
   void checkAnswer(bool choseNumber1) {
     if (gameOver) return;
 
-    // Determine the correct answer
     bool number1IsGreater = number1 > number2;
 
     if (choseNumber1 == number1IsGreater) {
