@@ -6,6 +6,7 @@ class LandingPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      backgroundColor: Colors.yellow,
       body: SafeArea(
         child: Padding(
           padding: const EdgeInsets.all(24),
@@ -19,11 +20,11 @@ class LandingPage extends StatelessWidget {
                 style: TextStyle(fontSize: 32, fontWeight: FontWeight.bold),
               ),
 
-              const SizedBox(height: 30),
+              const SizedBox(height: 90),
 
               // Image placeholder
               Container(
-                height: 220,
+                height: 240,
                 width: double.infinity,
                 decoration: BoxDecoration(
                   color: Colors.green.shade100,
@@ -48,13 +49,16 @@ class LandingPage extends StatelessWidget {
 
               // Signup button
               SizedBox(
-                width: double.infinity,
+                width: 250,
                 height: 50,
                 child: ElevatedButton(
                   onPressed: () {
                     // Navigate to signup page later
                   },
-                  child: const Text('Get Started / Sign Up'),
+                  child: const Text(
+                    'Get Started / Sign Up',
+                    style: TextStyle(fontSize: 20),
+                  ),
                 ),
               ),
 
@@ -62,16 +66,22 @@ class LandingPage extends StatelessWidget {
 
               // Login button
               SizedBox(
-                width: double.infinity,
+                width: 250,
                 height: 50,
-                child: OutlinedButton(
-                  onPressed: () {
-                    // Navigate to login page later
-                  },
-                  child: const Text('Login / Sign In'),
+                child: ElevatedButton(
+                  style: ElevatedButton.styleFrom(
+                    side: const BorderSide(color: Colors.green, width: 1.5),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(8),
+                    ),
+                  ),
+                  onPressed: () {},
+                  child: const Text(
+                    'Login / Sign In',
+                    style: TextStyle(fontSize: 20),
+                  ),
                 ),
               ),
-
               const SizedBox(height: 35),
 
               // About and Help
