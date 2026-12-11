@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../widgets/landing_pg_buttons.dart';
+
 class LandingPage extends StatelessWidget {
   const LandingPage({super.key});
 
@@ -48,40 +50,17 @@ class LandingPage extends StatelessWidget {
               const SizedBox(height: 35),
 
               // Signup button
-              SizedBox(
-                width: 250,
-                height: 50,
-                child: ElevatedButton(
-                  onPressed: () {
-                    // Navigate to signup page later
-                  },
-                  child: const Text(
-                    'Get Started / Sign Up',
-                    style: TextStyle(fontSize: 20),
-                  ),
-                ),
-              ),
+              LandingPgButton(title: 'Get Started / Sign Up', onPressed: () {}),
 
               const SizedBox(height: 15),
 
               // Login button
-              SizedBox(
-                width: 250,
-                height: 50,
-                child: ElevatedButton(
-                  style: ElevatedButton.styleFrom(
-                    side: const BorderSide(color: Colors.green, width: 1.5),
-                    shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.circular(8),
-                    ),
-                  ),
-                  onPressed: () {},
-                  child: const Text(
-                    'Login / Sign In',
-                    style: TextStyle(fontSize: 20),
-                  ),
-                ),
+              LandingPgButton(
+                title: 'Login / Sign In',
+                isPrimary: false,
+                onPressed: () {},
               ),
+
               const SizedBox(height: 35),
 
               // About and Help
