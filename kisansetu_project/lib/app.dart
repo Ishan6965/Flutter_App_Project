@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
-import 'pages/landing_page.dart';
+import 'pages/splash_pg.dart';
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
@@ -9,7 +9,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: const LandingPage(),
+      home: const SplashPage(),
     );
   }
 }
