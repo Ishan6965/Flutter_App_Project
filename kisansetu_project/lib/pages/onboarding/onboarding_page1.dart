@@ -1,5 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'onboarding_page2.dart';
+import '../landing_page.dart';
+
 class OnboardingPage extends StatelessWidget {
   const OnboardingPage({super.key});
 
@@ -14,7 +17,17 @@ class OnboardingPage extends StatelessWidget {
               // Skip button
               Align(
                 alignment: Alignment.topRight,
-                child: TextButton(onPressed: () {}, child: const Text('Skip')),
+                child: TextButton(
+                  onPressed: () {
+                    Navigator.pushReplacement(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => const LandingPage(),
+                      ),
+                    );
+                  },
+                  child: const Text('Skip'),
+                ),
               ),
 
               const Spacer(),
@@ -80,7 +93,14 @@ class OnboardingPage extends StatelessWidget {
                 width: double.infinity,
                 height: 50,
                 child: ElevatedButton(
-                  onPressed: () {},
+                  onPressed: () {
+                    Navigator.pushReplacement(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => const OnboardingPage2(),
+                      ),
+                    );
+                  },
                   child: const Text('Next', style: TextStyle(fontSize: 18)),
                 ),
               ),
