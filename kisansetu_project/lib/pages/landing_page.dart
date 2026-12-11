@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../widgets/landing_pg_buttons.dart';
+import 'login_page.dart';
 
 class LandingPage extends StatelessWidget {
   const LandingPage({super.key});
@@ -58,7 +59,12 @@ class LandingPage extends StatelessWidget {
               LandingPgButton(
                 title: 'Login / Sign In',
                 isPrimary: false,
-                onPressed: () {},
+                onPressed: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (context) => const LoginPage()),
+                  );
+                },
               ),
 
               const SizedBox(height: 35),
