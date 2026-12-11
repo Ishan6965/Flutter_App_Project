@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+
 import 'onboarding_page3.dart';
 
 class OnboardingPage2 extends StatelessWidget {
@@ -17,10 +18,16 @@ class OnboardingPage2 extends StatelessWidget {
                 alignment: Alignment.topRight,
                 child: TextButton(
                   onPressed: () {
-                    Navigator.pushReplacement(context,
+                    Navigator.pushReplacement(
+                      context,
 
-                    MaterialPageRoute(builder:(context) => const OnboardingPage3() ))
-                  }, child: const Text('Skip')),
+                      MaterialPageRoute(
+                        builder: (context) => const OnboardingPage3(),
+                      ),
+                    );
+                  },
+                  child: const Text('Skip'),
+                ),
               ),
 
               const Spacer(),
