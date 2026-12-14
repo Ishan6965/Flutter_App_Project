@@ -25,19 +25,12 @@ class LandingPage extends StatelessWidget {
 
               const SizedBox(height: 90),
 
-              // Image placeholder
-              Container(
+              // Display logo.jpeg here
+              Image.asset(
+                'assets/images/logo.jpeg',
                 height: 240,
                 width: double.infinity,
-                decoration: BoxDecoration(
-                  color: Colors.green.shade100,
-                  borderRadius: BorderRadius.circular(16),
-                ),
-                child: const Icon(
-                  Icons.agriculture,
-                  size: 100,
-                  color: Colors.green,
-                ),
+                fit: BoxFit.contain,
               ),
 
               const SizedBox(height: 25),
