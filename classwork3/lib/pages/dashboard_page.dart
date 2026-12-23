@@ -1,9 +1,9 @@
+import 'package:classwork3/pages/std_page.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'arithmetic_page.dart';
 import 'circle_page.dart';
 import 'si_page.dart';
-import 'student_page.dart';
 
 class DashboardPage extends StatefulWidget {
   const DashboardPage({super.key});

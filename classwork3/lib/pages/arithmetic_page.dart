@@ -1,9 +1,9 @@
+import 'package:classwork3/widgets/action_button.dart';
+import 'package:classwork3/widgets/input_field.dart';
+import 'package:classwork3/widgets/result_card.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../model/arithmetic_model.dart';
-import '../widget/action_button.dart';
-import '../widget/input_field.dart';
-import '../widget/result_card.dart';
 
 class ArithmeticPage extends StatefulWidget {
   const ArithmeticPage({super.key});
