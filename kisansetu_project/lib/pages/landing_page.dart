@@ -1,5 +1,6 @@
-import 'package:kisansetu_project/pages/signup_page.dart';
 import 'package:material_ui/material_ui.dart';
+
+import 'package:kisansetu_project/pages/signup_page.dart';
 
 import '../widgets/landing_pg_buttons.dart';
 import 'login_page.dart';
