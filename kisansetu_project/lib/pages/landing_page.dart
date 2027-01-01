@@ -23,7 +23,11 @@ class LandingPage extends StatelessWidget {
               // App name
               const Text(
                 'KisanSetu',
-                style: TextStyle(fontSize: 32, fontWeight: FontWeight.bold),
+                style: TextStyle(
+                  fontSize: 32,
+                  fontFamily: 'Poppins',
+                  fontWeight: FontWeight.bold,
+                ),
               ),
 
               const SizedBox(height: 90),
