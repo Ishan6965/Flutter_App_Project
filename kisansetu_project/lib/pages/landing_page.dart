@@ -1,3 +1,4 @@
+import 'package:kisansetu_project/pages/about_section.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'package:kisansetu_project/pages/signup_page.dart';
@@ -76,7 +77,14 @@ class LandingPage extends StatelessWidget {
                 mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                 children: [
                   TextButton(
-                    onPressed: () {},
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => const AboutSection(),
+                        ),
+                      );
+                    },
                     child: const Text('About KisanSetu'),
                   ),
                   TextButton(onPressed: () {}, child: const Text('Help')),
