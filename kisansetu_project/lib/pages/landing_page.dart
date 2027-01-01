@@ -1,3 +1,4 @@
+import 'package:kisansetu_project/pages/signup_page.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../widgets/landing_pg_buttons.dart';
@@ -44,8 +45,15 @@ class LandingPage extends StatelessWidget {
               const SizedBox(height: 35),
 
               // Signup button
-              LandingPgButton(title: 'Get Started / Sign Up', onPressed: () {}),
-
+              LandingPgButton(
+                title: 'Get Started / Sign Up',
+                onPressed: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (context) => const SignupPage()),
+                  );
+                },
+              ),
               const SizedBox(height: 15),
 
               // Login button
