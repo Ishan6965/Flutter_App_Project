@@ -43,7 +43,6 @@ class LandingPage extends StatelessWidget {
               const SizedBox(height: 25),
 
               // Tagline
-              // Tagline
               const Text(
                 'Rural to Urban',
                 style: TextStyle(
