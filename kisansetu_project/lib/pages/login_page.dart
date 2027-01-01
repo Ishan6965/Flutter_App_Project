@@ -1,3 +1,4 @@
+import 'package:kisansetu_project/pages/signup_page.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../widgets/landing_pg_buttons.dart';
@@ -81,7 +82,15 @@ class LoginPage extends StatelessWidget {
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
                   const Text("Don't have an account?"),
-                  TextButton(onPressed: () {}, child: const Text('Sign Up')),
+                  TextButton(
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(builder: (context) => SignupPage()),
+                      );
+                    },
+                    child: const Text('Sign Up'),
+                  ),
                 ],
               ),
             ],
