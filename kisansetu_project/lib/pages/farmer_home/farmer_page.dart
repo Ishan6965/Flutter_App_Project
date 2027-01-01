@@ -1,3 +1,5 @@
+import 'package:kisansetu_project/widgets/farmer_header.dart';
+import 'package:kisansetu_project/widgets/stat_card.dart';
 import 'package:material_ui/material_ui.dart';
 
 class FarmerPage extends StatelessWidget {

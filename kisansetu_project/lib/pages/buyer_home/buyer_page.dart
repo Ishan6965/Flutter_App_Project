@@ -1,7 +1,6 @@
+import 'package:kisansetu_project/widgets/buyer_searchbar.dart';
+import 'package:kisansetu_project/widgets/stat_card.dart';
 import 'package:material_ui/material_ui.dart';
-
-import '../widgets/buyer_widgets.dart';
-import '../widgets/stat_card.dart';
 
 class BuyerPage extends StatefulWidget {
   const BuyerPage({super.key});
