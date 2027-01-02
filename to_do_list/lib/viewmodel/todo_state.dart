@@ -1,5 +1,5 @@
 import 'package:equatable/equatable.dart';
-import 'package:to_do_list/pages/todo_model.dart';
+import 'package:to_do_list/model/todo_model.dart';
 
 enum TodoFilter { all, pending, completed }
 

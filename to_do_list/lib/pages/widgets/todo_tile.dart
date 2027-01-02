@@ -1,6 +1,6 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:to_do_list/pages/todo_model.dart';
+import 'package:to_do_list/model/todo_model.dart';
 import 'package:to_do_list/pages/widgets/show_todo_form.dart';
 import 'package:to_do_list/viewmodel/to_do_event.dart';
 import 'package:to_do_list/viewmodel/todo_viewmodel.dart';
